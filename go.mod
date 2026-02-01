@@ -1,4 +1,4 @@
-module github.com/Fantom-foundation/lachesis-base
+module github.com/panoptisDev/lachesis-base-pano
 
 go 1.22.0
 
