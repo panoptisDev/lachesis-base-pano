@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Fantom-foundation/lachesis-base/inter/dag"
+	"github.com/panoptisDev/lachesis-base-pano/inter/dag"
 )
 
 type DataSemaphore struct {

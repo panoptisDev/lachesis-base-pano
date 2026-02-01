@@ -7,7 +7,7 @@ package table
 import (
 	reflect "reflect"
 
-	kvdb "github.com/Fantom-foundation/lachesis-base/kvdb"
+	kvdb "github.com/panoptisDev/lachesis-base-pano/kvdb"
 	gomock "github.com/golang/mock/gomock"
 )
 

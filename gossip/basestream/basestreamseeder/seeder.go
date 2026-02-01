@@ -6,8 +6,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/Fantom-foundation/lachesis-base/gossip/basestream"
-	"github.com/Fantom-foundation/lachesis-base/utils/workers"
+	"github.com/panoptisDev/lachesis-base-pano/gossip/basestream"
+	"github.com/panoptisDev/lachesis-base-pano/utils/workers"
 )
 
 var (

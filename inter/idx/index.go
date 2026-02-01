@@ -1,7 +1,7 @@
 package idx
 
 import (
-	"github.com/Fantom-foundation/lachesis-base/common/bigendian"
+	"github.com/panoptisDev/lachesis-base-pano/common/bigendian"
 )
 
 type (

@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Fantom-foundation/lachesis-base/utils/wlru"
-	"github.com/Fantom-foundation/lachesis-base/utils/workers"
+	"github.com/panoptisDev/lachesis-base-pano/utils/wlru"
+	"github.com/panoptisDev/lachesis-base-pano/utils/workers"
 )
 
 /*

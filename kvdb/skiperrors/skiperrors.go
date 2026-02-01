@@ -1,7 +1,7 @@
 package skiperrors
 
 import (
-	"github.com/Fantom-foundation/lachesis-base/kvdb"
+	"github.com/panoptisDev/lachesis-base-pano/kvdb"
 )
 
 // wrapper is a kvdb.Store wrapper around any kvdb.Store.

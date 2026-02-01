@@ -3,7 +3,7 @@ package wlru
 import (
 	"sync"
 
-	"github.com/Fantom-foundation/lachesis-base/utils/simplewlru"
+	"github.com/panoptisDev/lachesis-base-pano/utils/simplewlru"
 )
 
 // Cache is a thread-safe fixed size LRU cache.

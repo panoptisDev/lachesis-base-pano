@@ -1,7 +1,7 @@
 package pos
 
 import (
-	"github.com/Fantom-foundation/lachesis-base/inter/idx"
+	"github.com/panoptisDev/lachesis-base-pano/inter/idx"
 )
 
 type (
